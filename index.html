@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow | Smart To-Do Manager</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/animations.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+</head>
+
+<body>
+
+<!-- Background Shapes -->
+<div class="bg-circle bg1"></div>
+<div class="bg-circle bg2"></div>
+
+<div class="app">
+
+    <!-- ================= Header ================= -->
+
+    <header class="header">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-list-check"></i>
+
+            <h1>TaskFlow</h1>
+
+        </div>
+
+        <button id="themeBtn">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </header>
+
+    <!-- ================= Dashboard ================= -->
+
+    <section class="dashboard">
+
+        <div class="card">
+
+            <h2 id="totalTasks">0</h2>
+
+            <p>Total Tasks</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="completedTasks">0</h2>
+
+            <p>Completed</p>
+
+        </div>
+
+        <div class="card">
+
+            <h2 id="pendingTasks">0</h2>
+
+            <p>Pending</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Progress ================= -->
+
+    <section class="progress-section">
+
+        <div class="progress-info">
+
+            <span>Today's Progress</span>
+
+            <span id="progressPercent">0%</span>
+
+        </div>
+
+        <div class="progress-bar">
+
+            <div id="progressFill"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Task Form ================= -->
+
+    <section class="task-form">
+
+        <form id="taskForm">
+
+            <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    maxlength="100">
+
+            <span id="characterCount">
+                    0 / 100
+                </span>
+
+            <div class="form-options">
+
+                <select id="category">
+
+                    <option value="Work">Work</option>
+
+                    <option value="Personal">Personal</option>
+
+                    <option value="Study">Study</option>
+
+                    <option value="Shopping">Shopping</option>
+
+                    <option value="Health">Health</option>
+
+                    <option value="Other">Other</option>
+
+                </select>
+
+                <select id="priority">
+
+                    <option value="Low">Low Priority</option>
+
+                    <option value="Medium">Medium Priority</option>
+
+                    <option value="High">High Priority</option>
+
+                </select>
+
+                <input
+                        type="date"
+                        id="dueDate">
+
+            </div>
+
+            <button type="submit"
+                    id="addTaskBtn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Task
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= Search & Filter ================= -->
+
+    <section class="controls">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search tasks...">
+
+        </div>
+
+        <div class="filters">
+
+            <button class="filter-btn active"
+                    data-filter="all">
+
+                All
+
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="active">
+
+                Active
+
+            </button>
+
+            <button class="filter-btn"
+                    data-filter="completed">
+
+                Completed
+
+            </button>
+
+        </div>
+
+        <select id="sortTasks">
+
+            <option value="newest">Newest</option>
+
+            <option value="oldest">Oldest</option>
+
+            <option value="priority">Priority</option>
+
+            <option value="alphabet">A-Z</option>
+
+            <option value="dueDate">Due Date</option>
+
+        </select>
+
+    </section>
+
+    <!-- ================= Task List ================= -->
+
+    <section class="task-container">
+
+        <ul id="taskList">
+
+            <!-- Tasks will appear here -->
+
+        </ul>
+
+        <div id="emptyState">
+
+            <i class="fa-solid fa-clipboard-list"></i>
+
+            <h2>No Tasks Yet</h2>
+
+            <p>Create your first task.</p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= Footer Buttons ================= -->
+
+    <section class="actions">
+
+        <button id="clearCompleted">
+
+            Clear Completed
+
+        </button>
+
+        <button id="deleteAll">
+
+            Delete All
+
+        </button>
+
+    </section>
+
+</div>
+
+<!-- Toast Notification -->
+
+<div id="toast"></div>
+
+<!-- JavaScript -->
+
+<script type="module"
+        src="js/main.js"></script>
+
+</body>
+
+</html>
