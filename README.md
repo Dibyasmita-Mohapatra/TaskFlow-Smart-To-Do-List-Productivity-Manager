@@ -180,26 +180,17 @@ No installation or external dependencies are required.
 
 ### Dashboard
 
-```
 <img width="1908" height="916" alt="Screenshot 2026-06-29 165859" src="https://github.com/user-attachments/assets/a379d261-48fc-4382-be46-b87dfc37c5e8" />
 
-```
 
 ### Task Management
 
-```
 <img width="1907" height="918" alt="Screenshot 2026-06-29 170036" src="https://github.com/user-attachments/assets/f40ce0f7-ec40-46e6-8bed-35cb365d5dfd" />
 
-```
 
 ### Dark Mode
 
-```
 <img width="1892" height="922" alt="Screenshot 2026-06-29 170059" src="https://github.com/user-attachments/assets/14698591-6adc-4746-a84a-a8585f1453af" />
-
-```
-
-> Replace these placeholders with actual screenshots after completing the project.
 
 ---
 
